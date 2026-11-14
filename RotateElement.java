@@ -1,0 +1,21 @@
+package com.basic.DSA.Arrays;
+
+public class RotateElement {
+	public static void main(String[] args)                /*-----------rotate elements in array------------*/
+	{
+		int arr[]= {10,20,30,40,50};
+		int k=2;
+		for(int r=1;r<=k;r++)
+		{
+			int first=arr[0];
+			for(int i=0;i<arr.length-1;i++)
+			{
+				arr[i]=arr[i+1];
+			}arr[arr.length-1]=first;
+		}
+		for(int x:arr)
+		{
+			System.out.print(x+" ");
+		}
+	}
+}
